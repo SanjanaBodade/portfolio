@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanjana Bodade | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Sanjana</div>
+  <div class="menu-toggle">☰</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#" id="openResume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Sanjana Bodade</span></h1>
+    <h2 class="typing"></h2>
+    <p>
+      IT Engineering Student & Web Developer passionate about building
+      responsive and user-friendly web applications.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#" class="btn secondary" id="openResumeBtn">View Resume</a>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img src="images/sanjana.jpg" alt="Sanjana Bodade">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="glass reveal">
+  <h2>About Me</h2>
+  <p>
+    I am an IT Engineering student with a strong academic record (CGPA 9.32)
+    and hands-on experience in web development. I enjoy converting ideas into
+    scalable and visually appealing web solutions.
+  </p>
+
+  <div class="stats">
+    <div>
+      <h3>9.32</h3>
+      <span>CGPA</span>
+    </div>
+    <div>
+      <h3>2+</h3>
+      <span>Projects</span>
+    </div>
+    <div>
+      <h3>1</h3>
+      <span>Internship</span>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="reveal">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>MongoDB</span>
+    <span>MySQL</span>
+    <span>Java</span>
+    <span>Python</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>NGO Website</h3>
+      <p>
+        Full-stack NGO website with donation handling, event management,
+        and responsive UI.
+      </p>
+      <span>HTML • CSS • JS • PHP • MySQL</span>
+    </div>
+
+    <div class="project-card">
+      <h3>Tour & Travel Website</h3>
+      <p>
+        Dynamic travel booking platform with backend APIs and database
+        integration.
+      </p>
+      <span>Node.js • MongoDB • Bootstrap</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="glass reveal">
+  <h2>Contact Me</h2>
+  <p>📧 bodadesanjana@gmail.com</p>
+  <p>📞 9226244212</p>
+</section>
+
+<footer>
+  © 2026 Sanjana Bodade | Web Developer
+</footer>
+
+<!-- ================= RESUME MODAL ================= -->
+<div id="resumeModal" class="resume-modal">
+  <div class="resume-content">
+    <span class="close-btn" id="closeResume">&times;</span>
+    <h2>My Resume</h2>
+
+    <iframe src="resume.pdf"></iframe>
+
+    <a href="resume.pdf" class="btn primary" download>Download Resume</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
